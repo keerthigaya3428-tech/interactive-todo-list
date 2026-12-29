@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A responsive interactive to-do list with browser Local Storage.">
+<title>TaskFlow | To-Do List</title><link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<main class="app">
+<header><a class="brand" href="#">✓ TaskFlow<span>.</span></a><time id="today"></time></header>
+<section class="hero"><p class="eyebrow">YOUR PERSONAL PRODUCTIVITY SPACE</p><h1>Make today <span>count.</span></h1><p>A little progress every day adds up to big results.</p></section>
+<section class="stats" aria-label="Task summary">
+<div><small>TOTAL TASKS</small><strong id="total">0</strong></div><div><small>COMPLETED</small><strong id="completed">0</strong></div><div><small>REMAINING</small><strong id="remaining">0</strong></div>
+</section>
+<section class="panel"><div class="panel-head"><div><p class="eyebrow">YOUR WORKSPACE</p><h2>My tasks <small id="count">0</small></h2></div><span class="saved">● Auto-saved</span></div>
+<form id="addForm"><label class="sr-only" for="taskInput">New task</label><input id="taskInput" maxlength="120" placeholder="What needs to get done?" required><button class="primary">＋ Add task</button></form>
+<div class="toolbar"><div class="filters"><button type="button" class="filter active" data-filter="all">All <b id="allCount">0</b></button><button type="button" class="filter" data-filter="active">Active <b id="activeCount">0</b></button><button type="button" class="filter" data-filter="completed">Completed <b id="doneCount">0</b></button></div><button id="clearCompleted" class="clear">Clear completed</button></div>
+<ul id="taskList" aria-live="polite"></ul><div id="empty" class="empty"><div>✦</div><h3>Nothing on your list yet</h3><p>Add your first task above and make today productive.</p></div>
+<footer><span id="left">0 tasks left</span><span>One task at a time ✨</span></footer></section>
+<p class="bottom">Made for focused days · Your tasks stay in this browser.</p></main>
+<dialog id="editDialog"><form id="editForm"><p class="eyebrow">UPDATE YOUR TASK</p><h2>Edit task</h2><input id="editInput" maxlength="120" required><div class="dialog-actions"><button type="button" id="cancel">Cancel</button><button class="primary">Save changes</button></div></form></dialog>
+<script src="script.js"></script></body></html>
